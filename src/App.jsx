@@ -96,7 +96,7 @@ function Hero() {
   return (
     <section id="home" ref={heroRef} className="relative min-h-[100dvh] w-full overflow-hidden">
       <div className="absolute inset-0">
-        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=2400&q=80" alt="Power washing" className="w-full h-full object-cover" />
+        <img src="/hero.jpg" alt="Power washing" className="w-full h-full object-cover" />
         <div className="absolute inset-0 bg-gradient-to-tr from-deep/90 via-deep/60 to-primary/20" />
         <div className="absolute inset-0 bg-gradient-to-t from-deep via-deep/30 to-transparent" />
       </div>

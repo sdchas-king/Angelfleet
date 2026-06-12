@@ -412,7 +412,7 @@ function Pillars() {
     return () => observer.disconnect()
   }, [])
   const pillars = [
-    { n: '01', title: 'Jobs Done', target: 500, suffix: '+', label: 'completed jobs', desc: 'Over 500 residential, commercial, and fleet washing jobs delivered with care and precision.' },
+    { n: '01', title: 'Jobs Done', target: 27, suffix: '+', label: 'completed jobs', desc: 'Over 27 residential, commercial, and fleet washing jobs delivered with care and precision.' },
     { n: '02', title: 'Satisfaction', target: 100, suffix: '%', label: 'satisfaction rate', desc: "We don't leave until the job is done right. Every surface cleaned to our exacting standard." },
     { n: '03', title: 'Response', target: 24, suffix: 'hr', label: 'quote turnaround', desc: 'Request a quote and hear back within 24 hours. Same-week service available in most areas.' },
   ]

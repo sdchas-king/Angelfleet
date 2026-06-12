@@ -678,7 +678,7 @@ function ContactForm() {
                   <div className="grid sm:grid-cols-2 gap-5">
                     <Field label="Full Name" required value={form.name} onChange={(v) => setForm({ ...form, name: v })} placeholder="Jane Smith" />
                     <Field label="Email Address" type="email" required value={form.email} onChange={(v) => setForm({ ...form, email: v })} placeholder="jane@email.com" />
-                    <Field label="Phone Number" type="tel" value={form.phone} onChange={(v) => setForm({ ...form, phone: v })} placeholder="(555) 000-0000" />
+                    <Field label="Phone Number" type="tel" value={form.phone} onChange={(v) => setForm({ ...form, phone: v })} placeholder="619-912-2681" />
                     <Field label="Zip Code" value={form.zip} onChange={(v) => setForm({ ...form, zip: v })} placeholder="12345" />
                   </div>
                   <div className="mt-5">
@@ -780,9 +780,9 @@ function Footer() {
           <div>
             <p className="font-mono text-[10px] uppercase tracking-[0.2em] text-primary mb-4">Contact</p>
             <ul className="space-y-2.5">
-              <li><a href="tel:+15550000000" className="text-white/65 hover:text-primary transition text-sm">(555) 000-0000</a></li>
+              <li><a href="tel:+16199122681" className="text-white/65 hover:text-primary transition text-sm">619-912-2681</a></li>
               <li><a href="mailto:info@angelfleetmaster.com" className="text-white/65 hover:text-primary transition text-sm">info@angelfleetmaster.com</a></li>
-              <li className="text-white/65 text-sm">Your City, State</li>
+              <li className="text-white/65 text-sm">San Diego / La Mesa &amp; Surrounding Areas</li>
             </ul>
           </div>
         </div>

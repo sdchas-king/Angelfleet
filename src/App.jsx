@@ -122,8 +122,8 @@ function Hero() {
             <a href="#contact" className="magnetic-btn group inline-flex items-center justify-center gap-2 bg-primary text-white font-semibold px-7 py-4 rounded-full shadow-2xl shadow-primary/40">
               Get a Free Quote <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
             </a>
-            <a href="tel:+15550000000" className="lift-on-hover inline-flex items-center justify-center gap-2 bg-white/10 backdrop-blur-md text-white border border-white/20 font-medium px-7 py-4 rounded-full">
-              <Phone className="h-4 w-4" /> (555) 000-0000
+            <a href="tel:+16199122681" className="lift-on-hover inline-flex items-center justify-center gap-2 bg-white/10 backdrop-blur-md text-white border border-white/20 font-medium px-7 py-4 rounded-full">
+              <Phone className="h-4 w-4" /> 619-912-2681
             </a>
           </div>
         </div>
@@ -638,13 +638,13 @@ function ContactForm() {
             </h2>
             <p className="text-muted text-lg mt-6 leading-relaxed max-w-md">Fill out your details and we'll get back to you quickly with a free, no-obligation quote.</p>
             <div className="mt-10 space-y-4">
-              <a href="tel:+15550000000" className="lift-on-hover flex items-center gap-4 group">
+              <a href="tel:+16199122681" className="lift-on-hover flex items-center gap-4 group">
                 <span className="h-12 w-12 rounded-2xl bg-primary/10 border border-primary/20 flex items-center justify-center group-hover:bg-primary transition">
                   <Phone className="h-5 w-5 text-primary group-hover:text-white" />
                 </span>
                 <span>
                   <span className="block font-mono text-[10px] uppercase tracking-widest text-muted">Call us</span>
-                  <span className="font-display font-semibold text-ink text-lg">(555) 000-0000</span>
+                  <span className="font-display font-semibold text-ink text-lg">619-912-2681</span>
                 </span>
               </a>
               <a href="mailto:info@angelfleetmaster.com" className="lift-on-hover flex items-center gap-4 group">
@@ -662,7 +662,7 @@ function ContactForm() {
                 </span>
                 <span>
                   <span className="block font-mono text-[10px] uppercase tracking-widest text-muted">Service area</span>
-                  <span className="font-display font-semibold text-ink text-lg">Your City &amp; Surrounding Areas</span>
+                  <span className="font-display font-semibold text-ink text-lg">San Diego / La Mesa &amp; Surrounding Areas</span>
                 </span>
               </div>
             </div>
